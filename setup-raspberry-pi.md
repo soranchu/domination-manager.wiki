@@ -57,6 +57,15 @@ https://qiita.com/hishi/items/8bdfd9d72fa8fe2e7573 を見ながら。
   iwgetid wlan0
   # AP名確認出来る
   ```
+
+* Wifi経由でssh繋がるか確認のため、いったん電源切って、外側のUSBに繋いで起動
+
+  ```sh
+  ssh pi@raspberrypi.local
+  ifconfig
+  # usb0 が繋がっていないことを確認
+  ```
+
 ## Node.jsのインストール
 https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
 
