@@ -34,6 +34,11 @@ https://qiita.com/hishi/items/8bdfd9d72fa8fe2e7573 を見ながら。
   ssh pi@raspberrypi.local
   # password: raspberry
   ```
+* パスワード変更
+
+  ```sh
+  passwd
+  ```
 
 ## Wifi 設定
 
@@ -52,3 +57,44 @@ https://qiita.com/hishi/items/8bdfd9d72fa8fe2e7573 を見ながら。
   iwgetid wlan0
   # AP名確認出来る
   ```
+## Node.jsのインストール
+https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
+
+* arch確認
+
+  ```sh
+  uname -a
+  # Linux raspberrypi 4.14.50+ #1122 Tue Jun 19 12:21:21 BST 2018 armv6l GNU/Linux
+  ```
+  * `armv6l` だった
+
+* https://nodejs.org/ja/download/ からarchにあったイメージをダウンロード
+
+  ```sh
+  wget https://nodejs.org/dist/v8.11.3/node-v8.11.3-linux-armv6l.tar.xz
+  ```
+* 展開して配置
+
+  ```sh
+  cd /usr/local
+  sudo xzcat ~/node-v8.11.3-linux-armv6l.tar.xz | sudo tar xvf -
+  sudo ln -s node-v8.11.3-linux-armv6l nodejs
+  ```
+
+  ```sh
+  vi ~/.profile
+
+  if [ -d "/usr/local/nodejs/bin" ] ; then
+    PATH="/usr/local/nodejs/bin:$PATH"
+  fi
+  ```
+
+  ```sh
+  . ~/.profile
+  ```
+
+  ```sh
+  node -v
+  # v8.11.3
+  ```
+
