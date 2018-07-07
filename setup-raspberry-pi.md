@@ -130,6 +130,26 @@ https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
 
 * `3 Boot Options` -> `B2 Wait wor network at boot` -> `<No>`
 
+## Git のインストール
+
+* 実行するコードをgithubから直接clone出来るようにする。
+* gitのインストール
+
+  ```sh
+  sudo apt-get --no-install-recommends install git
+  ```
+
+* github アクセス用のCredential作成
+
+  ```sh
+  ssh-keygen -t rsa -b 4096
+  ```
+
+* github に出来上がった鍵を登録
+  * `~/.ssh/id_rsa.pub` の 中身を https://github.com/settings/keys に追加する
+
+
+
 # Image Backup
 
 イメージバックアップをしておく。
