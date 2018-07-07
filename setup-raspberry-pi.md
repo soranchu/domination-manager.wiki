@@ -107,9 +107,32 @@ https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
   # v8.11.3
   ```
 
-## Image Backup
+## SPIの有効化ほか
 
-ここまででいちどイメージバックアップをしておく。
+* `raspi-config` で以下を設定する
+  * SPIを有効化
+  * UARTからのshellを無効化して、プログラムからアクセス有効化
+  * boot時のnetwork待ちを無効化
+
+### SPIを有効化
+
+* `5 Interfacing Options` -> `P4 SPI` -> `<Yes>`
+* 再起動後、 `/dev/spi*` があることを確認
+  ```sh
+  ls /dev/spi*
+  ```
+
+### UART
+
+* `5 Interfacing Options` -> `P6 Serial` -> `Login Sehll <No>` -> `Serial Port Hardware Enabled <Yes>`
+
+### 
+
+* `3 Boot Options` -> `B2 Wait wor network at boot` -> `<No>`
+
+# Image Backup
+
+イメージバックアップをしておく。
 
 * device名の確認
 
