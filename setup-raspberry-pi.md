@@ -107,3 +107,31 @@ https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
   # v8.11.3
   ```
 
+## Image Backup
+
+ここまででいちどイメージバックアップをしておく。
+
+* device名の確認
+
+  ```sh
+  #RasPiのSDを刺す前に確認
+  df -h
+  
+  #RasPiのSDを刺してもう一度確認
+  df -h
+  Filesystem                                                   Size   Used  Avail Capacity    iused               ifree 
+  %iused  Mounted on
+  (中略)
+  /dev/disk2s1                                                 43Mi   22Mi   21Mi    51%          0                   0  100%   /Volumes/boot
+  ```
+
+  * RasPiは `/dev/disk2` らしいことが分かる。
+
+* イメージの保存
+
+  ```sh
+  diskutil umountDisk /dev/disk2
+  sudo dd if=/dev/rdisk2 of=raspi-img.dmg bs=4m
+  ```
+
+ 
