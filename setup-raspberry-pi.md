@@ -126,7 +126,7 @@ https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
 
 * `5 Interfacing Options` -> `P6 Serial` -> `Login Sehll <No>` -> `Serial Port Hardware Enabled <Yes>`
 
-### 
+### 起動時network待ちを無効化
 
 * `3 Boot Options` -> `B2 Wait wor network at boot` -> `<No>`
 
