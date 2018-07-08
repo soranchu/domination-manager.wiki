@@ -8,7 +8,9 @@
    git@github.com:soranchu/domination-manager.git
   ```
 
+
 ## device tree overlay
+
 
 * GPIOをPullupするため、 `dts` から `dtb` を生成
 
