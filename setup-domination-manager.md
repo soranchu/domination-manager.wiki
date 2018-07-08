@@ -9,6 +9,7 @@
   ```
 
 ## device tree overlay
+https://github.com/fivdi/onoff/wiki/Enabling-Pullup-and-Pulldown-Resistors-on-The-Raspberry-Pi
 
 * GPIOをPullupするため、 `dts` から `dtb` を生成
 
