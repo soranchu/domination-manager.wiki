@@ -65,6 +65,13 @@ https://qiita.com/hishi/items/8bdfd9d72fa8fe2e7573 を見ながら。
   ifconfig
   # usb0 が繋がっていないことを確認
   ```
+## 乱数生成器を使う
+
+* `/dev/hwrng` があればHW乱数生成器がある。これを `dev/random` などで使えるようにする。
+
+  ```sh
+  sudo apt-get install rng-tools
+  ```
 
 ## Node.jsのインストール
 https://qiita.com/pochy9n/items/870c9cfd72343d5ec41e このへんを参考に。
