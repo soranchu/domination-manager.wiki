@@ -1,1 +1,3 @@
-Welcome to the domination-manager wiki!
+# domination-manager
+
+## [raspi setup](setup-raspberry-pi)
