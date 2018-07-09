@@ -1,6 +1,6 @@
 # domination-manager
 
-## [setup reaspberry pi](setup-raspberry-pi)
+## [setup raspberry pi](setup-raspberry-pi)
 
 ## [setup domination manager](setup-domination-manager)
 
